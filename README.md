@@ -1,2 +1,7 @@
-# demo-propiedades-francella
-Demo web para Propiedades Francella — diseñada por eterlab.
+# Propiedades Francella
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
